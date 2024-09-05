@@ -1,0 +1,1 @@
+[Daniel Rosenfield (Configuring virtual machines for use this semester).docx](https://github.com/user-attachments/files/16898863/Daniel.Rosenfield.Configuring.virtual.machines.for.use.this.semester.docx)
