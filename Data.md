@@ -25,4 +25,7 @@ parity blocks are calculated through the XOR operation
 
 there are other raid configs but they are mostly combinations of the other formulas for different use cases
 
-RAID is hot swappable, meaning they can be pulled and replaced while running (if configured to do so) this is valuable for servers where downtime is SIN
+RAID is hot swappable, meaning they can be pulled and replaced while running (if configured to do so) 
+this is valuable for servers where downtime is SIN
+
+
